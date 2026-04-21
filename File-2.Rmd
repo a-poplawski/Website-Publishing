@@ -1,0 +1,13 @@
+---
+title: "File2"
+author: "Alex Poplawski"
+date: "4/21/2026"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+When I was searching for my research, I found over 30 articles all providing strong statistics and facts concerning STEM education and the impact of Nonprofit Organizations.
+\

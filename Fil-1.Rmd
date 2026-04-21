@@ -1,0 +1,20 @@
+---
+title: "File1"
+author: "Alex Poplawski"
+date: "4/21/2026"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+I woke up this morning to finalize my presentation and learn why STEM education is vital to younger generations and the Nonprofit Organizations solutions. 
+
+<p>
+A <a href="https://twfind.org/the-role-of-nonprofits-in-supporting-stem-education"/>link</a> to TWFIND
+</p>
+
+<p>
+To read more about the day of my research search, click <a href="File2.html">here</a>. 
+<p>
